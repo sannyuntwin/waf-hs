@@ -1,0 +1,24 @@
+2026/01/05 16:58:25 rules.go:42: WAF rules loaded successfully
+2026/01/05 16:58:25 main.go:32: Server error: listen tcp :8080: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+2026/01/05 16:58:53 rules.go:42: WAF rules loaded successfully
+2026/01/05 16:58:53 main.go:32: Server error: listen tcp :8080: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+2026/01/05 17:02:12 rules.go:42: WAF rules loaded successfully
+2026/01/05 17:02:12 main.go:32: Server error: listen tcp :8080: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+2026/01/05 17:04:36 rules.go:42: WAF rules loaded successfully
+2026/01/05 17:07:40 rules.go:42: WAF rules loaded successfully
+2026/01/05 17:07:40 main.go:32: Server error: listen tcp :8080: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+2026/01/05 17:09:47 rules.go:42: WAF rules loaded successfully
+2026/01/05 17:09:47 main.go:32: Server error: listen tcp :8080: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+2026/01/05 17:11:31 rules.go:42: WAF rules loaded successfully
+2026/01/05 17:11:31 main.go:32: Server error: listen tcp :8080: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+2026/01/05 17:12:28 waf.go:34: Blocked request from [: /?name=<script>
+2026/01/05 17:12:53 waf.go:34: Blocked request from [: /?data=onerror=
+2026/01/05 17:13:48 rules.go:42: WAF rules loaded successfully
+2026/01/05 17:13:48 main.go:32: Server error: listen tcp :8080: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+2026/01/05 17:14:46 waf.go:34: Blocked request from [: /?data=onerror=
+2026/01/05 17:18:06 waf.go:34: Blocked request from [: /?name=<script>
+2026/01/05 17:18:47 waf.go:34: Blocked request from [: /?name=<script>
+2026/01/05 17:18:48 waf.go:34: Blocked request from [: /?data=onerror=
+2026/01/05 17:18:49 waf.go:34: Blocked request from [: /
+2026/01/05 17:24:16 waf.go:34: Blocked request from [: /?name=<script>
+2026/01/05 17:24:25 waf.go:34: Blocked request from [: /?data=onerror=

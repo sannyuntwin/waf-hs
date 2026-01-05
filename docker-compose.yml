@@ -1,0 +1,40 @@
+services:
+  waf_postgres:
+    image: postgres:15
+    container_name: waf_postgres
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: wafdb
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  waf_backend:
+    build: 
+     context: ./backend
+     dockerfile: Dockerfile
+    container_name: waf_backend
+    depends_on:
+      waf_postgres:
+        condition: service_healthy
+    environment:
+      DB_HOST: waf_postgres
+      DB_PORT: 5432
+      DB_USER: postgres
+      DB_PASS: postgres
+      DB_NAME: wafdb
+    ports:
+      - "8080:8080"
+
+  waf_openresty:
+    build: ./openresty
+    container_name: waf_openresty
+    depends_on:
+      - waf_backend
+    ports:
+      - "80:80"

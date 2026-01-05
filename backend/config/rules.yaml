@@ -1,0 +1,10 @@
+blocked_patterns:
+  sql_injection:
+    - "union select"
+    - "drop table"
+  xss:
+    - "<script>"
+    - "onerror="
+rate_limit_per_minute: 60
+blocked_ips:
+  - "192.168.1.10"
